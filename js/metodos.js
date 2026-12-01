@@ -138,14 +138,3 @@ $(function () {
     }
   });
 });
-```[cite: 4]
-
-*Verificación:* Guarda `js/metodos.js` y abre `index.html` en tu navegador; los campos de la reserva (`#factura`, fechas, horas y pasajero) deben seguir cargando con normalidad y, al pulsar **View details**, debe abrirse el modal con los tramos[cite: 3, 4].
-
-### Siguiente paso para subirlo a GitHub
-Cuando confirmes que se ve y se cierra bien en el navegador, ejecuta en tu terminal dentro de la carpeta del proyecto:
-
-```bash
-git add index.html styles/section2.css js/metodos.js
-git commit -m "Add flight details modal and segment data to metodos.js"
-git push
