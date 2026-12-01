@@ -1,27 +1,27 @@
 /* Definimos la fuente local */
 @font-face {
-    font-family: 'Montserrat';
+    font-family: "Montserrat", system-ui, -apple-system, Arial, sans-serif;
     src: url('fonts/Montserrat-Regular.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
 }
 
 @font-face {
-    font-family: 'Montserrat';
+    font-family: "Montserrat", system-ui, -apple-system, Arial, sans-serif;
     src: url('fonts/Montserrat-SemiBold.ttf') format('truetype');
     font-weight: 600;
     font-style: normal;
 }
 
 @font-face {
-    font-family: 'Montserrat';
+    font-family: "Montserrat", system-ui, -apple-system, Arial, sans-serif;
     src: url('fonts/Montserrat-Bold.ttf') format('truetype');
     font-weight: 700;
     font-style: normal;
 }
 
 @font-face {
-    font-family: 'Montserrat';
+    font-family: "Montserrat", system-ui, -apple-system, Arial, sans-serif;
     src: url('fonts/Montserrat-ExtraBold.ttf') format('truetype');
     font-weight: 800;
     font-style: normal;
