@@ -1,0 +1,169 @@
+/* =========================================
+   EL FONDO OSCURO (Overlay)
+   ========================================= */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Negro con 50% de opacidad */
+    z-index: 2000; /* Asegura que esté por encima de todo */
+    
+    /* Flexbox para centrar la ventana blanca */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Oculto por defecto (lo activaremos con JS) */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Clase que se añade con JavaScript para mostrar el modal */
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* =========================================
+   LA VENTANA BLANCA (Contenido)
+   ========================================= */
+.modal-content {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 800px; /* Ancho máximo como en tu foto */
+    border-radius: 12px;
+    padding: 30px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    max-height: 90vh; /* Evita que se salga de la pantalla */
+    overflow-y: auto; /* Permite scroll si hay muchos vuelos */
+}
+
+/* Botón de cerrar (X) */
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #333;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: #ff0000;
+}
+
+/* =========================================
+   ESTILO DE LAS TARJETAS INTERNAS
+   ========================================= */
+.modal-flight-card {
+    background-color: #F8F9FA; /* Gris muy claro */
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.modal-flight-card:last-child {
+    margin-bottom: 0;
+}
+
+/* Cabecera de la tarjeta (Clase y Estado) */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.flight-class h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.flight-class p {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+}
+
+.status-badge {
+    background-color: #E0E7FF; /* Azul pálido */
+    color: #3730A3;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Ruta del vuelo */
+.flight-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.city h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.city p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Centro de la ruta (Línea, tiempo, aerolínea) */
+.route-center {
+    flex-grow: 1;
+    margin: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.duration, .airline {
+    font-size: 12px;
+    color: #666;
+}
+
+.route-line {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.route-line .dot {
+    width: 10px;
+    height: 10px;
+    background-color: #F59E0B; /* Naranja */
+    border-radius: 50%;
+}
+
+.route-line .line {
+    flex-grow: 1;
+    height: 2px;
+    background-color: #1a1a1a; /* Línea negra */
+    margin: 0 2px;
+}
+
+.route-line .plane-icon {
+    color: #F59E0B;
+    font-size: 18px;
+    transform: rotate(45deg); /* Gira el avión */
+}

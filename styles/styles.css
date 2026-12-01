@@ -128,3 +128,49 @@ body {
         display: none;
     }
 }
+
+/* Estilo para el enlace del logo */
+.logo-link {
+    display: flex; /* Ayuda a mantener la alineación si tienes texto al lado */
+    align-items: center;
+    text-decoration: none; /* Quita el subrayado por si acaso */
+    border: none; /* Quita cualquier borde azul */
+}
+
+/* Asegúrate de que tu imagen no se deforme dentro del enlace */
+.logo-img {
+    height: 50px; /* O el tamaño que ya tenías */
+    width: auto;
+    object-fit: contain;
+    /* Opcional: un efecto al pasar el mouse */
+    transition: opacity 0.3s ease;
+}
+
+/* Efecto sutil al pasar el mouse por encima del logo */
+.logo-link:hover .logo-img {
+    opacity: 0.8; /* Se vuelve un poquito transparente */
+}
+
+.btn-contact {
+    /* Tus estilos actuales se mantienen */
+    background-color: #FFB800;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    
+    /* NUEVOS AJUSTES PARA EL ENLACE <a> */
+    text-decoration: none; /* Quita el subrayado */
+    display: inline-flex;  /* Mantiene el icono y el texto alineados */
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-contact:hover {
+    background-color: #e6a600;
+}
