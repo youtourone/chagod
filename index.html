@@ -14,12 +14,10 @@
     <link rel="stylesheet" href="styles/section2.css" />
     <link rel="stylesheet" href="styles/section3.css" />
     <link rel="stylesheet" href="styles/footer.css" />
-    `
 
     <script src="js/jquery-4.0.0.min.js"></script>
     <script src="js/data.js"></script>
     <script src="js/metodos.js"></script>
-
   </head>
   <body>
     <header>
@@ -134,7 +132,7 @@
 
           <!-- Botón inferior -->
           <div class="card-footer">
-            <button class="btn-details">View details</button>
+            <button type="button" class="btn-details" data-leg="outbound">View details</button>
           </div>
         </div>
 
@@ -167,14 +165,14 @@
             <!-- Destino -->
             <div class="city-block">
               <div class="city-code">SCU</div>
-              <div id="fecha_llegada_scu"  class="date"></div>
+              <div id="fecha_llegada_scu" class="date"></div>
               <div id="hora_llegada_scu" class="time"></div>
             </div>
           </div>
 
           <!-- Botón inferior -->
           <div class="card-footer">
-            <button class="btn-details">View details</button>
+            <button type="button" class="btn-details" data-leg="inbound">View details</button>
           </div>
         </div>
       </div>
@@ -354,39 +352,134 @@
       <i class="fa-brands fa-whatsapp"></i>
     </a>
 
-    <button id="abrir">Abrir popup</button>
-
-    <div
-      id="modal"
-      style="
-        display: none;
-        position: fixed;
-        inset: 0;
-        background: rgba(0, 0, 0, 0.5);
-      "
-    >
-      <div
-        style="
-          background: #fff;
-          padding: 20px;
-          margin: 100px auto;
-          width: 300px;
-        "
-      >
-        <p>Hola, soy un popup</p>
-        <button id="cerrar">Cerrar</button>
+    <!-- Modal de detalles de vuelo -->
+    <div id="flightDetailsModal" class="flight-modal-backdrop" aria-hidden="true">
+      <div class="flight-modal-card" role="dialog" aria-modal="true" aria-labelledby="flightModalTitle">
+        <button type="button" id="closeFlightModal" class="flight-modal-close" aria-label="Close">&times;</button>
+        <h3 id="flightModalTitle" class="sr-only">Flight details</h3>
+        <div id="flightModalSegments" class="flight-modal-segments"></div>
       </div>
     </div>
-
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script>
-      $("#abrir").on("click", function () {
-        $("#modal").show();
-      });
-
-      $("#cerrar").on("click", function () {
-        $("#modal").hide();
-      });
-    </script>
   </body>
 </html>
+```[cite: 3]
+
+*Verificación:* Abre `index.html` en el navegador y revisa que no queden elementos de prueba (`#abrir` o `#modal` anterior) ni errores en la consola (`F12`).
+
+---
+
+### 2. Estilos del modal en `styles/section2.css`
+
+Añade esto al final de `styles/section2.css` para que el fondo se oscurezca y cada tramo se vea enmarcado como en el video:
+
+```css
+.flight-modal-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 2000;
+}
+
+.flight-modal-backdrop.is-open {
+  display: flex;
+}
+
+.flight-modal-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 720px;
+  padding: 42px 24px 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.flight-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  line-height: 1;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.flight-segment-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px 22px;
+  margin-bottom: 14px;
+  background: #ffffff;
+}
+
+.flight-segment-card:last-child {
+  margin-bottom: 0;
+}
+
+.flight-segment-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.flight-segment-meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.45;
+}
+
+.flight-segment-status {
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.flight-segment-route {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+
+.flight-point-code {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.flight-point-date,
+.flight-point-time,
+.flight-duration,
+.flight-airline {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.flight-duration {
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 4px;
+  margin-bottom: 4px;
+  min-width: 120px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
