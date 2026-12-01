@@ -14,7 +14,24 @@ window.datos = {
     "email": "bustamanteedrialis89@gmail.com",
     "nationality": "CUBA",
     "gender": "Male",
-    "phone": "+5926756006"
-
-
-}
+    "phone": "+5926756006",
+    "aerolinea": "Sky High",
+    "estado_vuelo": "Confirmed",
+    "escala_ida": "SDQ",
+    "vuelo_ida_1": "821",
+    "fecha_escala_ida": "2026-06-17",
+    "hora_escala_ida": "17:45",
+    "duracion_ida_1": "01:15",
+    "vuelo_ida_2": "764",
+    "hora_salida_escala_ida": "19:00",
+    "duracion_ida_2": "02:35",
+    "escala_vuelta": "SDQ",
+    "vuelo_vuelta_1": "765",
+    "fecha_escala_vuelta": "2026-06-30",
+    "hora_escala_vuelta": "22:55",
+    "duracion_vuelta_1": "02:30",
+    "vuelo_vuelta_2": "820",
+    "fecha_escala_vuelta_salida": "2026-07-01",
+    "hora_salida_escala_vuelta": "08:15",
+    "duracion_vuelta_2": "01:25"
+};
