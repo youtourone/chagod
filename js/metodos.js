@@ -16,4 +16,21 @@ $(function () {
   $("#nationality").text(d.nationality);
   $("#gender").text(d.gender);
   $("#phone").text(d.phone);
+
+  $("#izq_fecha_salida_scu").text(d.izq_fecha_salida_scu);
+  $("#izq_hora_salida_scu").text(d.izq_hora_salida_scu);
+  $("#izq_fecha_llegada_sdq").text(d.izq_fecha_llegada_sdq);
+  $("#izq_hora_llegada_sdq").text(d.izq_hora_llegada_sdq);
+  $("#izq_fecha_salida_sdq").text(d.izq_fecha_salida_sdq);
+  $("#izq_hora_salida_sdq").text(d.izq_hora_salida_sdq);
+  $("#izq_fecha_llegada_geo").text(d.izq_fecha_llegada_geo);
+  $("#izq_hora_llegada_geo").text(d.izq_hora_llegada_geo);
+  $("#der_fecha_salida_geo").text(d.der_fecha_salida_geo);
+  $("#der_hora_salida_geo").text(d.der_hora_salida_geo);
+  $("#der_fecha_llegada_sdq").text(d.der_fecha_llegada_sdq);
+  $("#der_hora_llegada_sdq").text(d.der_hora_llegada_sdq);
+  $("#der_fecha_salida_sdq").text(d.der_fecha_salida_sdq);
+  $("#der_hora_salida_sdq").text(d.der_hora_salida_sdq);
+  $("#der_fecha_llegada_scu").text(d.der_fecha_llegada_scu);
+  $("#der_hora_llegada_scu").text(d.der_hora_llegada_scu);
 });
