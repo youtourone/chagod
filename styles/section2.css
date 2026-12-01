@@ -382,3 +382,116 @@
         font-size: 22px;
     }
 }
+/* =========================================
+   MODAL DE DETALLES DE VUELO
+   ========================================= */
+.flight-modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+.flight-modal-backdrop.is-open {
+    display: flex;
+}
+
+.flight-modal-card {
+    position: relative;
+    background: #ffffff;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 720px;
+    padding: 42px 24px 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.flight-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    line-height: 1;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.flight-segment-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px 22px;
+    margin-bottom: 14px;
+    background: #ffffff;
+}
+
+.flight-segment-card:last-child {
+    margin-bottom: 0;
+}
+
+.flight-segment-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.flight-segment-meta {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    line-height: 1.45;
+}
+
+.flight-segment-status {
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+.flight-segment-route {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 18px;
+    text-align: center;
+}
+
+.flight-point-code {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.flight-point-date,
+.flight-point-time,
+.flight-duration,
+.flight-airline {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.flight-duration {
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
+    min-width: 120px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
