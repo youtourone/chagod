@@ -16,7 +16,7 @@ window.datos = {
     "gender": "Male",
     "phone": "+54656006",
 
-    "izq_fecha_salida_scu": "2026-12-23
+    "izq_fecha_salida_scu": "2026-12-23",
     "izq_hora_salida_scu": "16:30",
     "izq_fecha_llegada_sdq": "2027-01-13",
     "izq_hora_llegada_sdq": "17:45",
@@ -28,7 +28,7 @@ window.datos = {
 
     "der_fecha_salida_geo": "2027-01-12",
     "der_hora_salida_geo": "20:35",
-    "der_fecha_llegada_sdq": "2026-06-30",
+    "der_fecha_llegada_sdq": "2027-01-13",
     "der_hora_llegada_sdq": "23:10",
 
     "der_fecha_salida_sdq": "2026-12-23",
