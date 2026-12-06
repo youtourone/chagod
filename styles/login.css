@@ -1,0 +1,171 @@
+/* --- RESET BÁSICO --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f8f9fa;
+  height: 100vh;
+  overflow: hidden; /* Evita el scroll en la página de login */
+}
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+   ========================================= */
+.login-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+/* =========================================
+   LADO IZQUIERDO (Formulario)
+   ========================================= */
+.login-left {
+  width: 50%; /* Ocupa la mitad de la pantalla */
+  display: flex;
+  justify-content: center; /* Centra horizontalmente el formulario */
+  align-items: center; /* Centra verticalmente el formulario */
+  background-color: #f7f8fa; /* Gris muy clarito para que el blanco resalte */
+}
+
+.login-form-wrapper {
+  width: 100%;
+  max-width: 400px; /* Ancho máximo del formulario */
+  padding: 20px;
+  text-align: center;
+}
+
+.login-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+/* Los inputs */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 18px 25px;
+  border: none;
+  border-radius: 30px; /* Forma de píldora */
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  color: #333;
+  outline: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03); /* Sombra sutil */
+  transition: box-shadow 0.3s;
+}
+
+.input-group input:focus {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Sombra más fuerte al hacer focus */
+}
+
+.input-group input::placeholder {
+  color: #333; /* El texto del placeholder es oscuro en tu imagen */
+}
+
+/* El botón */
+.btn-login {
+  width: 100%;
+  padding: 18px;
+  background-color: #ffb800; /* Amarillo corporativo */
+  color: #1a1a1a;
+  border: none;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition:
+    background-color 0.3s,
+    transform 0.1s;
+}
+
+.btn-login:hover {
+  background-color: #e6a600;
+}
+
+.btn-login:active {
+  transform: scale(0.98); /* Efecto de pulsación */
+}
+
+/* =========================================
+   LADO DERECHO (Imagen y Logo)
+   ========================================= */
+.login-right {
+  width: 50%;
+  position: relative; /* Para posicionar el logo y el overlay */
+
+  /* PON AQUÍ LA IMAGEN DE FONDO DE LAS NUBES */
+  background-image: url("../img/fondo-avion.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* TRUCO: El efecto del triángulo oscuro de la ventana del avión */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 0); /* Forma normal */
+}
+
+/* El logo en la esquina superior derecha */
+.brand-logo {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  z-index: 10;
+}
+
+.brand-logo img {
+  height: 45px; /* Ajusta según tu logo */
+  width: auto;
+}
+
+/* El degradado oscuro de la derecha (El marco de la ventana) */
+.image-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  /* Degradado de transparente a negro en la esquina inferior derecha */
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0) 60%,
+    rgba(0, 0, 0, 0.9) 100%
+  );
+  z-index: 1;
+}
+
+/* =========================================
+   DISEÑO RESPONSIVO (Para móviles)
+   ========================================= */
+@media (max-width: 900px) {
+  .login-container {
+    flex-direction: column; /* Se apilan en vertical */
+  }
+
+  .login-left {
+    width: 100%;
+    height: 100vh; /* Ocupa toda la pantalla en móvil */
+  }
+
+  .login-right {
+    display: none; /* Ocultamos la imagen en móviles para que no ocupe espacio */
+  }
+}

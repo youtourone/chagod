@@ -1,36 +1,34 @@
-$(function () {
-  d = window.datos;
-  $("#factura").text(d.factura);
-  $("#fecha_salida_scu").text(d.fecha_salida_scu);
-  $("#fecha_llegada_geo").text(d.fecha_llegada_geo);
-  $("#fecha_salida_geo").text(d.fecha_salida_geo);
-  $("#fecha_llegada_scu").text(d.fecha_llegada_scu);
-  $("#hora_salida_scu").text(d.hora_salida_scu);
-  $("#hora_llegada_geo").text(d.hora_llegada_geo);
-  $("#hora_salida_geo").text(d.hora_salida_geo);
-  $("#hora_llegada_scu").text(d.hora_llegada_scu);
-  $("#person").text(d.person);
-  $("#passport").text(d.passport);
-  $("#category").text(d.category);
-  $("#email").text(d.email);
-  $("#nationality").text(d.nationality);
-  $("#gender").text(d.gender);
-  $("#phone").text(d.phone);
+$(document).ready(function () {
+  // Si no hay una sesión guardada, lo devolvemos al login
+  if (sessionStorage.getItem("logueado") !== "true") {
+    window.location.href = "login.html";
+  }
 
-  $("#izq_fecha_salida_scu").text(d.izq_fecha_salida_scu);
-  $("#izq_hora_salida_scu").text(d.izq_hora_salida_scu);
-  $("#izq_fecha_llegada_sdq").text(d.izq_fecha_llegada_sdq);
-  $("#izq_hora_llegada_sdq").text(d.izq_hora_llegada_sdq);
-  $("#izq_fecha_salida_sdq").text(d.izq_fecha_salida_sdq);
-  $("#izq_hora_salida_sdq").text(d.izq_hora_salida_sdq);
-  $("#izq_fecha_llegada_geo").text(d.izq_fecha_llegada_geo);
-  $("#izq_hora_llegada_geo").text(d.izq_hora_llegada_geo);
-  $("#der_fecha_salida_geo").text(d.der_fecha_salida_geo);
-  $("#der_hora_salida_geo").text(d.der_hora_salida_geo);
-  $("#der_fecha_llegada_sdq").text(d.der_fecha_llegada_sdq);
-  $("#der_hora_llegada_sdq").text(d.der_hora_llegada_sdq);
-  $("#der_fecha_salida_sdq").text(d.der_fecha_salida_sdq);
-  $("#der_hora_salida_sdq").text(d.der_hora_salida_sdq);
-  $("#der_fecha_llegada_scu").text(d.der_fecha_llegada_scu);
-  $("#der_hora_llegada_scu").text(d.der_hora_llegada_scu);
+  const d = window.datos;
+
+  // Recorremos el objeto de datos
+  for (let key in d) {
+    if (d.hasOwnProperty(key)) {
+      // Buscamos si existe un elemento con ese ID en el HTML
+      const $element = $("#" + key);
+
+      // Si el elemento existe, le insertamos el texto
+      if ($element.length) {
+        $element.text(d[key]);
+      }
+    }
+  }
+
+  // Manejo especial para los enlaces (Email y Teléfono)
+  // porque necesitamos cambiar el href además del texto
+  if (d.email) {
+    $("#email")
+      .text(d.email)
+      .attr("href", "mailto:" + d.email);
+  }
+  if (d.phone) {
+    $("#phone")
+      .text(d.phone)
+      .attr("href", "tel:" + d.phone);
+  }
 });

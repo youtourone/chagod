@@ -1,4 +1,5 @@
 window.datos = {
+    "verificationCode": "6E71E7672",
     "factura": "267186",
     "fecha_salida_scu": "2026-06-17",
     "fecha_llegada_geo": "2026-06-17",

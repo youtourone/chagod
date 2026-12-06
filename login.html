@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChagodTour - Verify Document</title>
+
+    <!-- Importamos la fuente Montserrat para un look moderno -->
+    <link rel="stylesheet" href="styles/fonts.css" />
+
+    <link rel="stylesheet" href="styles/login.css" />
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="js/credenciales.js"></script>
+    <script src="js/login.js"></script>
+  </head>
+  <body>
+    <div class="login-container">
+      <!-- ========================================== -->
+      <!-- LADO IZQUIERDO (Formulario)                -->
+      <!-- ========================================== -->
+      <div class="login-left">
+        <div class="login-form-wrapper">
+          <h2 class="login-title">Verify document</h2>
+          <p class="login-subtitle">
+            Fill in the following form to verify your document
+          </p>
+
+          <form id="verifyForm">
+            <div class="input-group">
+              <input
+                type="text"
+                id="verificationCode"
+                placeholder="Verification code *"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <input
+                type="text"
+                id="passport"
+                placeholder="Passport *"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn-login">Verify</button>
+
+            <!-- AQUÍ ESTÁ EL FAMOSO ELEMENTO -->
+            <p
+              id="loginMessage"
+              style="margin-top: 15px; font-size: 14px; font-weight: 500"
+            ></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- ========================================== -->
+      <!-- LADO DERECHO (Imagen y Logo)               -->
+      <!-- ========================================== -->
+      <div class="login-right">
+        <!-- Logo de la esquina -->
+        <div class="brand-logo">
+          <!-- Asegúrate de tener la ruta correcta a tu logo -->
+        </div>
+
+        <!-- La imagen del avión se pone en el CSS como background -->
+        <div class="image-overlay"></div>
+      </div>
+    </div>
+  </body>
+</html>
