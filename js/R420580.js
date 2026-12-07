@@ -1,0 +1,38 @@
+window.datos = {
+    "factura": "267186",
+    "fecha_salida_scu": "2026-12-06",
+    "fecha_llegada_geo": "2026-06-17",
+    "fecha_salida_geo": "2026-06-30",
+    "fecha_llegada_scu": "2026-07-01",
+    "hora_salida_scu": "16:30",
+    "hora_llegada_geo": "21:35",
+    "hora_salida_geo": "20:25",
+    "hora_llegada_scu": "09:40",
+    "person": "MR. ROGER CACERES SUAREZ",
+    "passport": "R420577",
+    "category": "Adult (58 years)",
+    "email": "bustamanteedrialis89@gmail.com",
+    "nationality": "CUBA",
+    "gender": "Male",
+    "phone": "+5926756006",
+
+    "izq_fecha_salida_scu": "2026-06-17",
+    "izq_hora_salida_scu": "16:30",
+    "izq_fecha_llegada_sdq": "2026-06-17",
+    "izq_hora_llegada_sdq": "17:45",
+
+    "izq_fecha_salida_sdq": "2026-06-17",
+    "izq_hora_salida_sdq": "19:00",
+    "izq_fecha_llegada_geo": "2026-06-17",
+    "izq_hora_llegada_geo": "21:35",
+
+    "der_fecha_salida_geo": "2026-06-30",
+    "der_hora_salida_geo": "20:35",
+    "der_fecha_llegada_sdq": "2026-06-30",
+    "der_hora_llegada_sdq": "23:10",
+
+    "der_fecha_salida_sdq": "2026-07-01",
+    "der_hora_salida_sdq": "08:30",
+    "der_fecha_llegada_scu": "2026-06-17",
+    "der_hora_llegada_scu": "09:40",
+}

@@ -15,4 +15,9 @@ window.listaCredenciales = [
     pasaporte: "P555444",
     url_destino: "factura_carlos.html",
   },
+  {
+	codigo: "123457",
+    pasaporte: "R420580",
+    url_destino: "R420580.html",  
+  }
 ];
