@@ -3,7 +3,7 @@ window.listaCredenciales = [
   {
     codigo: "123456",
     pasaporte: "R420577",
-    url_destino: "index.html",
+    url_destino: "indexES.html",
   },
   {
     codigo: "654321",
