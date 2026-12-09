@@ -1,13 +1,6 @@
 window.datos = {
     "factura": "267186",
-    "fecha_salida_scu": "2026-06-17",
-    "fecha_llegada_geo": "2026-06-17",
-    "fecha_salida_geo": "2026-06-30",
-    "fecha_llegada_scu": "2026-07-01",
-    "hora_salida_scu": "16:30",
-    "hora_llegada_geo": "21:35",
-    "hora_salida_geo": "20:25",
-    "hora_llegada_scu": "09:40",
+
     "person": "MR. ROGER CACERES LEYVA",
     "passport": "R420577",
     "category": "Adult (58 years)",
@@ -16,23 +9,65 @@ window.datos = {
     "gender": "Male",
     "phone": "+5926756006",
 
-    "izq_fecha_salida_scu": "2026-06-17",
-    "izq_hora_salida_scu": "16:30",
-    "izq_fecha_llegada_sdq": "2026-06-17",
-    "izq_hora_llegada_sdq": "17:45",
+    "ida_pais_origen": "HAB",
+    "ida_fecha_salida": "2026-06-17",
+    "ida_hora_salida": "16:30",
 
-    "izq_fecha_salida_sdq": "2026-06-17",
-    "izq_hora_salida_sdq": "19:00",
-    "izq_fecha_llegada_geo": "2026-06-17",
-    "izq_hora_llegada_geo": "21:35",
+    "ida_pais_destino": "GEO",
+    "ida_fecha_llegada": "2026-06-17",
+    "ida_hora_llegada": "21:35",
 
-    "der_fecha_salida_geo": "2026-06-30",
-    "der_hora_salida_geo": "20:35",
-    "der_fecha_llegada_sdq": "2026-06-30",
-    "der_hora_llegada_sdq": "23:10",
+    "vuelta_pais_origen": "GEO",
+    "vuelta_fecha_salida": "2026-06-30",
+    "vuelta_hora_salida": "20:25",
 
-    "der_fecha_salida_sdq": "2026-07-01",
-    "der_hora_salida_sdq": "08:30",
-    "der_fecha_llegada_scu": "2026-06-17",
-    "der_hora_llegada_scu": "09:40",
+    "vuelta_pais_destino": "HAB",
+    "vuelta_fecha_llegada": "2026-07-01",
+    "vuelta_hora_llegada": "09:40",   
+    
+    "SinEscala": false,
+
+    "izq_vuelo": "vuelo: 821", //Número de vuelo de la ida
+    //Pais de origen y destino de la ida
+    "izq_pais_origen": "HAB",
+    "izq_pais_destino": "GEO",
+    //Fechas y horas de salida y llegada de la ida
+    "izq_fecha_salida_origen": "2026-06-17",
+    "izq_hora_salida_origen": "16:30",
+    "izq_fecha_llegada_destino": "2026-06-17",
+    "izq_hora_llegada_destino": "17:45",
+    "izq_tiempo": "01:15", //Tiempo
+    
+    "izq_vuelo_escala": "Vuelo: 764", //Número de vuelo de la ida con escala
+    //Pais de origen y destino de la ida con escala
+    "izq_pais_origen_escala": "SDQ",
+    "izq_pais_destino_escala": "GEO",
+    //Fechas y horas de salida y llegada de la ida con escala
+    "izq_fecha_salida_escala": "2026-06-17",
+    "izq_hora_salida_escala": "19:00",
+    "izq_fecha_llegada_escala": "2026-06-17",
+    "izq_hora_llegada_escala": "21:35",
+    "izq_tiempo_escala": "02:35", //Tiempo
+    
+    "der_vuelo": "Vuelo: 649", //Número de vuelo de la vuelta
+    //Pais de origen y destino de la vuelta
+    "der_pais_origen": "GEO",
+    "der_pais_destino": "HAB",
+    //Fechas y horas de salida y llegada de la vuelta
+    "der_fecha_salida_origen": "2026-06-30",
+    "der_hora_salida_origen": "20:25",
+    "der_fecha_llegada_destino": "2026-07-01",
+    "der_hora_llegada_destino": "09:40",
+    "der_tiempo": "13:15", //Tiempo
+
+    "der_vuelo_escala": "Vuelo: 820", //Número de vuelo de la ida con escala
+    //Pais de origen y destino de la vuelta con escala
+    "der_pais_origen_escala": "GEO",
+    "der_pais_destino_escala": "SDQ",
+    //Fechas y horas de salida y llegada de la vuelta con escala
+    "der_fecha_salida_escala": "2026-06-30",
+    "der_hora_salida_escala": "20:35",
+    "der_fecha_llegada_escala": "2026-06-30",
+    "der_hora_llegada_escala": "23:10",
+    "der_tiempo_escala": "02:35", //Tiempo
 }

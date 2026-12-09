@@ -32,8 +32,13 @@ $(document).ready(function () {
     if (usuarioEncontrado) {
       // --- ÉXITO ---
 
-      // A. Iniciamos la sesión (Guardamos datos en el navegador)
-      sessionStorage.setItem("logueado", "true");
+      // En login.js, dentro del if(usuarioEncontrado):
+      sessionStorage.setItem("usuarioLogueado", "true");
+      // Guardamos la ruta del archivo de datos en la sesión
+      sessionStorage.setItem(
+        "archivoDatosUsuario",
+        usuarioEncontrado.archivo_datos,
+      );
 
       // B. Mostramos mensaje de éxito
       $("#loginMessage")

@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChagodTour</title>
+    <!-- Importamos la fuente Montserrat para un look moderno -->
+    <link rel="stylesheet" href="styles/fonts.css" />
+    <!-- Importamos iconos de FontAwesome para el usuario y la flecha -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Poner esto -->
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/section1.css" />
+    <link rel="stylesheet" href="styles/section2.css" />
+    <link rel="stylesheet" href="styles/section3.css" />
+    <link rel="stylesheet" href="styles/modal.css" />
+    <link rel="stylesheet" href="styles/footer.css" />
+    `
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="js/metodos.js"></script>
+    <script src="js/modal.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <!-- LOGO (Izquierda) -->
+        <div class="logo-container">
+          <!-- NOTA: Aquí debes poner la ruta real de tu imagen de logo -->
+          <a href="https://www.chagodtour.travel/" class="logo-link">
+            <img
+              src="img/logo/ChagodTour.png"
+              alt="ChagodTour Logo"
+              class="logo-img"
+            />
+          </a>
+        </div>
+
+        <!-- MENÚ (Derecha) -->
+        <ul class="nav-links">
+          <li><a href="#" class="active">Inicio</a></li>
+          <li class="dropdown">
+            <a href="#">Mis reservas <i class="fa-solid fa-chevron-down"></i></a>
+          </li>
+          <li><a href="#">Destinos</a></li>
+          <li><a href="#">Quiénes somos</a></li>
+          <li><a href="#">Empleos</a></li>
+
+          <!-- Selector de Idioma -->
+          <li class="lang-selector">
+            <img src="img/icons/es.png" alt="ES Flag" class="flag-icon" />
+            <span>ES</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </li>
+
+          <!-- Icono de Usuario -->
+          <li class="user-icon">
+            <a href="#">
+              <i class="fa-regular fa-circle-user"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <section class="hero-section">
+      <!-- Contenedor del texto y botón -->
+      <div class="hero-content">
+        <h1>Reserva de vuelo <br /><span id="factura"></span></h1>
+        <p>
+          Tu confianza nos impulsa a ofrecerte siempre lo mejor.
+          ¡Esperemos verte pronto en tu próxima aventura!
+        </p>
+        <a href="#" class="btn-search">Busca otra reserva</a>
+      </div>
+    </section>
+    <!-- ENVOLVEMOS TODO EN UN SECTION -->
+    <section class="main-container">
+      <!-- 1. Etiqueta Confirmed -->
+      <div class="status-container">
+        <div class="status-badge">
+          <i class="fa-solid fa-check"></i> Confirmado
+        </div>
+      </div>
+
+      <!-- 2. Caja de Advertencia (Amarilla) -->
+      <div class="warning-card">
+        <h2>Importante: Pago de su reserva</h2>
+        <p>
+          En estos momentos no contamos con métodos de pago en línea. Por favor, contacte lo antes
+          posible con uno de nuestros agentes para completar el pago de su reserva. Estaremos
+          encantados de asistirle.
+        </p>
+        <div class="btn-container">
+          <!-- Cambiamos button por <a> y añadimos el enlace -->
+          <a
+            href="https://wa.me/message/64UTHNWYQZD6F1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contact"
+          >
+            <i class="fa-solid fa-headset"></i> Contactar a un agente
+          </a>
+        </div>
+      </div>
+
+      <!-- 3. Contenedor de Tarjetas de Vuelo -->
+      <!-- Contenedor de las dos tarjetas -->
+      <div class="flights-container">
+        <!-- ========================================== -->
+        <!-- TARJETA 1: IDA                             -->
+        <!-- ========================================== -->
+        <div class="flight-card">
+          <div class="flight-info">
+            <!-- Origen -->
+            <div class="city-block">
+              <div id="ida_pais_origen" class="city-code"></div>
+              <div id="ida_fecha_salida" class="date"></div>
+              <div id="ida_hora_salida" class="time"></div>
+            </div>
+
+            <!-- Gráfico de la ruta (Línea y puntos) -->
+            <div class="route-graphic">
+              <div class="route-line">
+                <div class="dot dot-start"></div>
+                <div class="line"></div>
+                <div class="dot dot-stop"></div>
+                <div class="line"></div>
+                <div class="plane-icon">
+                  <i class="fa-solid fa-plane"></i>
+                </div>
+              </div>
+              <div class="stop-label">1 escala</div>
+            </div>
+
+            <!-- Destino -->
+            <div class="city-block">
+              <div id="ida_pais_destino" class="city-code"></div>
+              <div id="ida_fecha_llegada" class="date"></div>
+              <div id="ida_hora_llegada" class="time"></div>
+            </div>
+          </div>
+
+          <!-- Botón inferior -->
+          <div class="card-footer">
+            <button id="izq-details" class="btn-details">Ver detalles</button>
+          </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- TARJETA 2: VUELTA (GEO -> SCU)             -->
+        <!-- ========================================== -->
+        <div class="flight-card">
+          <div class="flight-info">
+            <!-- Origen -->
+            <div class="city-block">
+              <div id="vuelta_pais_origen" class="city-code"></div>
+              <div id="vuelta_fecha_salida" class="date"></div>
+              <div id="vuelta_hora_salida" class="time"></div>
+            </div>
+
+            <!-- Gráfico de la ruta (Línea y puntos) -->
+            <div class="route-graphic">
+              <div class="route-line">
+                <div class="dot dot-start"></div>
+                <div class="line"></div>
+                <div class="dot dot-stop"></div>
+                <div class="line"></div>
+                <div class="plane-icon">
+                  <i class="fa-solid fa-plane"></i>
+                </div>
+              </div>
+              <div class="stop-label">1 escala</div>
+            </div>
+
+            <!-- Destino -->
+            <div class="city-block">
+              <div id="vuelta_pais_destino" class="city-code">SCU</div>
+              <div id="vuelta_fecha_llegada" class="date"></div>
+              <div id="vuelta_hora_llegada" class="time"></div>
+            </div>
+          </div>
+
+          <!-- Botón inferior -->
+          <div class="card-footer">
+            <button id="der-details" class="btn-details">Ver detalles</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contenedor principal de la sección -->
+    <section class="passengers-section">
+      <h2 class="section-title">Pasajeros</h2>
+
+      <!-- TARJETA DEL PASAJERO -->
+      <div class="passenger-card">
+        <!-- Nombre del pasajero -->
+        <h3 id="person" class="passenger-name"></h3>
+
+        <!-- Cuadrícula de datos (2 columnas) -->
+        <div class="passenger-details-grid">
+          <!-- Columna Izquierda -->
+          <div class="details-column">
+            <div class="detail-item">
+              <span class="detail-label">Pasaporte:</span>
+              <span id="passport" class="detail-extra"></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Categoría:</span>
+              <span id="category" class="detail-extra"></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Correo electrónico:</span>
+              <a
+                id="email"
+                href="mailto:bustamanteedrialis89@gmail.com"
+                class="detail-value"
+              ></a>
+            </div>
+          </div>
+
+          <!-- Columna Derecha -->
+          <div class="details-column">
+            <div class="detail-item">
+              <span class="detail-label">Nacionalidad:</span>
+              <span id="nationality" class="detail-extra"></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Género:</span>
+              <span id="gender" class="detail-"></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Teléfono:</span>
+              <a id="phone" href="tel:+5926756006" class="detail-value"></a>
+            </div>
+          </div>
+        </div>
+        <!-- Fin de la cuadrícula -->
+
+        <!-- Separador y Equipaje -->
+        <div class="luggage-section">
+          <h4 class="luggage-title">Equipaje</h4>
+          <div class="luggage-badge">
+            <i class="fa-solid fa-suitcase-rolling"></i> Incluido 1x32 Kg.
+          </div>
+        </div>
+      </div>
+
+      <!-- SECCIÓN DEL CÓDIGO QR -->
+      <div class="qr-container">
+        <!-- Nota: En un proyecto real, la imagen del QR vendría de una API o de tu servidor -->
+        <img
+          src="img/codigo-qr.png"
+          alt="Código QR de la reserva"
+          class="qr-image"
+        />
+      </div>
+    </section>
+    <section class="main-container">
+      <!-- 2. Caja de Advertencia (Amarilla) -->
+      <div class="warning-card">
+        <h2>¿Problemas con tu reserva?</h2>
+        <p>
+          Si tienes algún inconveniente o pregunta respecto a tu reserva, no dudes en contactarnos. Estamo
+          aquí para ayudarte y asegurarnos de que tu experiencia sea satisfactoria.
+        </p>
+        <div class="btn-container">
+          <!-- Cambiamos button por <a> y añadimos el enlace -->
+          <a
+            href="https://wa.me/message/64UTHNWYQZD6F1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contact"
+          >
+            <i class="fa-solid fa-headset"></i> Contactar a un agente
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Envolvemos todo el footer en una etiqueta semántica -->
+    <footer class="site-footer">
+      <!-- La ola superior (SVG) -->
+      <div class="footer-wave">
+        <svg
+          data-name="Layer 1"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+            class="shape-fill"
+          ></path>
+        </svg>
+      </div>
+
+      <!-- Contenido principal del footer -->
+      <div class="footer-content">
+        <!-- Columna 1: Logo y Redes -->
+        <div class="footer-col brand-col">
+          <!-- Nota: Reemplaza con tu logo real -->
+          <img
+            src="img/logo-footer.png"
+            alt="ChagodTour Logo"
+            class="footer-logo"
+          />
+          <p class="brand-subtitle">Jamaican Tour Operator</p>
+
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#"><i class="fa-solid fa-paper-plane"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Site Map -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Site map</h4>
+          <ul class="footer-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Destinos</a></li>
+            <li><a href="#">Quiénes somos</a></li>
+            <li><a href="#">Empleos</a></li>
+            <li><a href="#">Verificar documento</a></li>
+            <li><a href="#">Verificar pago</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Relevant Information -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Informaciones relevantes</h4>
+          <ul class="footer-links">
+            <li><a href="#">Términos y condiciones</a></li>
+            <li><a href="#">Políticas de cookies</a></li>
+            <li><a href="#">Políticas de privacidad</a></li>
+            <li><a href="#">Políticas de devoluciones</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Formulario de Suscripción -->
+        <div class="footer-col newsletter-col">
+          <p class="newsletter-text">Manténgase al tanto de las novedades de Chagod Tour.</p>
+          <form class="newsletter-form">
+            <div class="input-group">
+              <input type="text" placeholder="Nombre *" required />
+            </div>
+            <div class="input-group">
+              <input type="email" placeholder="Correo electrónico *" required />
+            </div>
+            <button type="submit" class="btn-subscribe">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Barra inferior de Copyright -->
+      <div class="footer-bottom">
+        <p>Desarrollado por <strong>Chagod Software</strong></p>
+        <p>© 2023 CHAGOD TOUR JAMAICA LIMITED.</p>
+      </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/message/64UTHNWYQZD6F1" class="whatsapp-float">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Fondo oscuro y contenedor del Modal -->
+     <!-- PRIMER MODAL (Para el botón izquierdo) -->
+    <div class="modal-overlay" id="flightModal">
+      <!-- La ventana blanca -->
+      <div class="modal-content">
+        <!-- Botón de cerrar (X) -->
+        <button class="modal-close" id="closeModal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Tarjeta de Vuelo 1 -->
+        <div class="modal-flight-card">
+          <div class="card-header">
+            <div class="flight-class">
+              <h3>Clase económica (E)</h3>
+              <p id="izq_vuelo">Vuelo: 821</p>
+            </div>
+            <div class="status-badge">
+              <i class="fa-solid fa-check"></i> Confirmado
+            </div>
+          </div>
+
+          <div class="flight-route">
+            <!-- Origen -->
+            <div class="city">
+              <h4 id="izq_pais_origen">SCU</h4>
+              <p id="izq_fecha_salida_origen"></p>
+              <p id="izq_hora_salida_origen"></p>
+            </div>
+
+            <!-- Línea central -->
+            <div class="route-center">
+              <span id="izq_tiempo" class="duration">01:15</span>
+              <div class="route-line">
+                <div class="dot start"></div>
+                <div class="line"></div>
+                <div class="plane-icon"><i class="fa-solid fa-plane"></i></div>
+              </div>
+              <span class="airline">Sky High</span>
+            </div>
+
+            <!-- Destino -->
+            <div class="city">
+              <h4 id="izq_pais_destino"></h4>
+              <p id="izq_fecha_llegada_destino"></p>
+              <p id="izq_hora_llegada_destino"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta de Vuelo 2 -->
+        <div id="izq_tarjeta_vuelo_2" class="modal-flight-card">
+          <div class="card-header">
+            <div class="flight-class">
+              <h3>Clase económica (E)</h3>
+              <p id="izq_vuelo_escala"></p>
+            </div>
+            <div class="status-badge">
+              <i class="fa-solid fa-check"></i> Confirmado
+            </div>
+          </div>
+
+          <div class="flight-route">
+            <!-- Origen -->
+            <div class="city">
+              <h4 id="izq_pais_origen_escala"></h4>
+              <p id="izq_fecha_salida_escala"></p>
+              <p id="izq_hora_salida_escala"></p>
+            </div>
+
+            <!-- Línea central -->
+            <div class="route-center">
+              <span id="izq_tiempo_escala" class="duration">02:35</span>
+              <div class="route-line">
+                <div class="dot start"></div>
+                <div class="line"></div>
+                <div class="plane-icon"><i class="fa-solid fa-plane"></i></div>
+              </div>
+              <span class="airline">Sky High</span>
+            </div>
+
+            <!-- Destino -->
+            <div class="city">
+              <h4 id="izq_pais_destino_escala"></h4>
+              <p id="izq_fecha_llegada_escala"></p>
+              <p id="izq_hora_llegada_escala"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Modal derecho-->
+    <!-- SEGUNDO MODAL (Para el botón derecho) -->
+    <div class="modal-overlay" id="flightModalRight">
+      <div class="modal-content">
+        <!-- Botón de cerrar (X) -->
+        <button class="modal-close" id="closeModalRight">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- Tarjeta de Vuelo 1 (Vuelta) -->
+        <div class="modal-flight-card">
+          <div class="card-header">
+            <div class="flight-class">
+              <h3>Clase económica (E)</h3>
+              <p id="der_vuelo"></p>
+            </div>
+            <div class="status-badge">
+              <i class="fa-solid fa-check"></i> Confirmado
+            </div>
+          </div>
+
+          <div class="flight-route">
+            <div class="city">
+              <h4 id="der_pais_origen">GEO</h4>
+              <p id="der_fecha_salida_origen"></p>
+              <p id="der_hora_salida_origen"></p>
+            </div>
+
+            <div class="route-center">
+              <span id="der_tiempo" class="duration">02:45</span>
+              <div class="route-line">
+                <div class="dot start"></div>
+                <div class="line"></div>
+                <div class="plane-icon"><i class="fa-solid fa-plane"></i></div>
+              </div>
+              <span class="airline">Sky High</span>
+            </div>
+
+            <div class="city">
+              <h4>SDQ</h4>
+              <p id="der_fecha_llegada_destino"></p>
+              <p id="der_hora_llegada_destino"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta de Vuelo 2 -->
+        <div id="der_tarjeta_vuelo_2" class="modal-flight-card">
+          <div class="card-header">
+            <div class="flight-class">
+              <h3>Clase económica (E)</h3>
+              <p id="der_vuelo_escala">Vuelo: 820</p>
+            </div>
+            <div class="status-badge">
+              <i class="fa-solid fa-check"></i> Confirmado
+            </div>
+          </div>
+
+          <div class="flight-route">
+            <div class="city">
+              <h4 id="der_pais_origen_escala">SDQ</h4>
+              <p id="der_fecha_salida_escala"></p>
+              <p id="der_hora_salida_escala"></p>
+            </div>
+
+            <div class="route-center">
+              <span id="der_tiempo_escala" class="duration">01:10</span>
+              <div class="route-line">
+                <div class="dot start"></div>
+                <div class="line"></div>
+                <div class="plane-icon"><i class="fa-solid fa-plane"></i></div>
+              </div>
+              <span class="airline">Sky High</span>
+            </div>
+
+            <div class="city">
+              <h4>SCU</h4>
+              <p id="der_fecha_llegada_escala"></p>
+              <p id="der_hora_llegada_escala"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
