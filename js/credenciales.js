@@ -1,7 +1,7 @@
 // Base de datos de verificaciones
 window.listaCredenciales = [
   {
-    codigo: "123456",
+    codigo: "8E18E1234",
     pasaporte: "R320466",
     url_destino: "indexES.html",
   },
