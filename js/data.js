@@ -1,31 +1,31 @@
 window.datos = {
     "factura": "267186",
 
-    "person": "MR. ROGER CACERES LEYVA",
-    "passport": "R420577",
-    "category": "Adult (58 years)",
+    "person": "MS. YUSLEISYS DE LAS MERCEDES PEREZ CRUZ",
+    "passport": "P104168",
+    "category": "Adult (33 years)",
     "email": "bustamanteedrialis89@gmail.com",
     "nationality": "CUBA",
-    "gender": "Male",
-    "phone": "+5926756006",
+    "gender": "fem",
+    "phone": "+5355705004",
 
     "ida_pais_origen": "HAB",
-    "ida_fecha_salida": "2026-06-17",
+    "ida_fecha_salida": "2026-12-28",
     "ida_hora_salida": "16:30",
 
     "ida_pais_destino": "GEO",
-    "ida_fecha_llegada": "2026-06-17",
+    "ida_fecha_llegada": "2026-12-28",
     "ida_hora_llegada": "21:35",
 
     "vuelta_pais_origen": "GEO",
-    "vuelta_fecha_salida": "2026-06-30",
+    "vuelta_fecha_salida": "2027-01-12",
     "vuelta_hora_salida": "20:25",
 
     "vuelta_pais_destino": "HAB",
-    "vuelta_fecha_llegada": "2026-07-01",
+    "vuelta_fecha_llegada": "2027-01-12",
     "vuelta_hora_llegada": "09:40",   
     
-    "SinEscala": false,
+    "SinEscala": true,
 
     "izq_vuelo": "vuelo: 821", //Número de vuelo de la ida
     //Pais de origen y destino de la ida
