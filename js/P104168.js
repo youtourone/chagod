@@ -55,10 +55,10 @@ window.datos = {
     "der_pais_destino": "HAB",
     //Fechas y horas de salida y llegada de la vuelta
     "der_fecha_salida_origen": "2027-01-12",
-    "der_hora_salida_origen": "16:30",
+    "der_hora_salida_origen": "20:25",
     "der_fecha_llegada_destino": "2027-01-12",
-    "der_hora_llegada_destino": "21:45",
-    "der_tiempo": "04:15", //Tiempo
+    "der_hora_llegada_destino": "23:40",
+    "der_tiempo": "03:15", //Tiempo
 
     "der_vuelo_escala": "Vuelo: 820", //Número de vuelo de la ida con escala
     //Pais de origen y destino de la vuelta con escala
