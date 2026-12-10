@@ -47,7 +47,7 @@ window.datos = {
     "izq_hora_salida_escala": "19:00",
     "izq_fecha_llegada_escala": "2026-06-17",
     "izq_hora_llegada_escala": "21:35",
-    "izq_tiempo_escala": "02:35", //Tiempo
+    "izq_tiempo_escala": "04:15", //Tiempo
     
     "der_vuelo": "Vuelo: 649", //Número de vuelo de la vuelta
     //Pais de origen y destino de la vuelta
@@ -55,10 +55,10 @@ window.datos = {
     "der_pais_destino": "HAB",
     //Fechas y horas de salida y llegada de la vuelta
     "der_fecha_salida_origen": "2027-01-12",
-    "der_hora_salida_origen": "20:25",
-    "der_fecha_llegada_destino": "2026-07-01",
-    "der_hora_llegada_destino": "09:40",
-    "der_tiempo": "13:15", //Tiempo
+    "der_hora_salida_origen": "16:30",
+    "der_fecha_llegada_destino": "2026-12-28",
+    "der_hora_llegada_destino": "21:45",
+    "der_tiempo": "04:15", //Tiempo
 
     "der_vuelo_escala": "Vuelo: 820", //Número de vuelo de la ida con escala
     //Pais de origen y destino de la vuelta con escala
