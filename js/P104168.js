@@ -33,9 +33,9 @@ window.datos = {
     "izq_pais_destino": "GEO",
     //Fechas y horas de salida y llegada de la ida
     "izq_fecha_salida_origen": "2026-12-28",
-    "izq_hora_salida_origen": "17:30",
+    "izq_hora_salida_origen": "16:30",
     "izq_fecha_llegada_destino": "2026-12-28",
-    "izq_hora_llegada_destino": "21:45",
+    "izq_hora_llegada_destino": "21:35",
     "izq_tiempo": "04:15", //Tiempo
     
     "izq_vuelo_escala": "Vuelo: 764", //Número de vuelo de la ida con escala
