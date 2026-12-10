@@ -4,7 +4,7 @@ window.datos = {
     "person": "MS. YUSLEISYS DE LAS MERCEDES PEREZ CRUZ",
     "passport": "P104168",
     "category": "Adult (33 years)",
-    "email": "bustamanteedrialis89@gmail.com",
+    "email": "yusleisysm@gmail.com",
     "nationality": "CUBA",
     "gender": "fem",
     "phone": "+5355705004",
@@ -40,7 +40,7 @@ window.datos = {
     
     "izq_vuelo_escala": "Vuelo: 764", //Número de vuelo de la ida con escala
     //Pais de origen y destino de la ida con escala
-    "izq_pais_origen_escala": "SDQ",
+    "izq_pais_origen_escala": "HAB",
     "izq_pais_destino_escala": "GEO",
     //Fechas y horas de salida y llegada de la ida con escala
     "izq_fecha_salida_escala": "2027-01-12",
@@ -63,7 +63,7 @@ window.datos = {
     "der_vuelo_escala": "Vuelo: 820", //Número de vuelo de la ida con escala
     //Pais de origen y destino de la vuelta con escala
     "der_pais_origen_escala": "GEO",
-    "der_pais_destino_escala": "SDQ",
+    "der_pais_destino_escala": "HAB",
     //Fechas y horas de salida y llegada de la vuelta con escala
     "der_fecha_salida_escala": "2026-06-30",
     "der_hora_salida_escala": "20:35",
