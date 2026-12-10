@@ -56,7 +56,7 @@ window.datos = {
     //Fechas y horas de salida y llegada de la vuelta
     "der_fecha_salida_origen": "2027-01-12",
     "der_hora_salida_origen": "16:30",
-    "der_fecha_llegada_destino": "2026-12-8",
+    "der_fecha_llegada_destino": "2027-01-12",
     "der_hora_llegada_destino": "21:45",
     "der_tiempo": "04:15", //Tiempo
 
