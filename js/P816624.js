@@ -6,15 +6,15 @@ window.datos = {
     "category": "Adult (42 years)",
     "email": "miclindanay@gmail.com",
     "nationality": "CUBA",
-    "gender": "mas",
+    "gender": "Masculino",
     "phone": "+5358460930",
 
     "ida_pais_origen": "CUB",
-    "ida_fecha_salida": "2026-12-28",
+    "ida_fecha_salida": "2026-12-24",
     "ida_hora_salida": "16:30",
 
     "ida_pais_destino": "GEO",
-    "ida_fecha_llegada": "2026-12-28",
+    "ida_fecha_llegada": "2026-12-24",
     "ida_hora_llegada": "21:35",
 
     "vuelta_pais_origen": "GEO",
@@ -33,9 +33,9 @@ window.datos = {
     "izq_pais_destino": "SANTO DOMINGO LAS AMERICAS (SDQ)",
     //Fechas y horas de salida y llegada de la ida
     "izq_fecha_salida_origen": "2026-12-24",
-    "izq_hora_salida_origen": "16:30",
-    "izq_fecha_llegada_destino": "2026-12-28",
-    "izq_hora_llegada_destino": "17:45",
+    "izq_hora_salida_origen": "10:45",
+    "izq_fecha_llegada_destino": "2026-12-24",
+    "izq_hora_llegada_destino": "12:00",
     "izq_tiempo": "01:15", //Tiempo
     
     "izq_vuelo_escala": "Vuelo: 764", //Número de vuelo de la ida con escala
@@ -44,10 +44,10 @@ window.datos = {
     "izq_pais_destino_escala": "GEORGETOWN (GEO)",
     //Fechas y horas de salida y llegada de la ida con escala
     "izq_fecha_salida_escala": "2027-01-07",
-    "izq_hora_salida_escala": "19:00",
-    "izq_fecha_llegada_escala": "2026-06-17",
-    "izq_hora_llegada_escala": "21:35",
-    "izq_tiempo_escala": "04:15", //Tiempo
+    "izq_hora_salida_escala": "13:00",
+    "izq_fecha_llegada_escala": "2027-01-07",
+    "izq_hora_llegada_escala": "15:35",
+    "izq_tiempo_escala": "02:35m", //Tiempo
     
     "der_vuelo": "Vuelo: 649", //Número de vuelo de la vuelta
     //Pais de origen y destino de la vuelta
