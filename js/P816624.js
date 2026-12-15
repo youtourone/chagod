@@ -27,7 +27,7 @@ window.datos = {
     
     "SinEscala": false,
 
-    "izq_vuelo": "vuelo: 821", //Número de vuelo de la ida
+    "izq_vuelo": "Vuelo: 821", //Número de vuelo de la ida
     //Pais de origen y destino de la ida
     "izq_pais_origen": "SANTIAGO DE CUBA (SCU)",
     "izq_pais_destino": "SANTO DOMINGO LAS AMERICAS (SDQ)",
@@ -47,7 +47,7 @@ window.datos = {
     "izq_hora_salida_escala": "13:00",
     "izq_fecha_llegada_escala": "2026-12-24",
     "izq_hora_llegada_escala": "15:35",
-    "izq_tiempo_escala": "02:35m", //Tiempo
+    "izq_tiempo_escala": "02:35", //Tiempo
     
     "der_vuelo": "Vuelo: 649", //Número de vuelo de la vuelta
     //Pais de origen y destino de la vuelta
