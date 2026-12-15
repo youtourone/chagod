@@ -9,21 +9,21 @@ window.datos = {
     "gender": "Masculino",
     "phone": "+5358460930",
 
-    "ida_pais_origen": "CUB",
+    "ida_pais_origen": "SCU",
     "ida_fecha_salida": "2026-12-24",
-    "ida_hora_salida": "16:30",
+    "ida_hora_salida": "10:45",
 
     "ida_pais_destino": "GEO",
     "ida_fecha_llegada": "2026-12-24",
-    "ida_hora_llegada": "21:35",
+    "ida_hora_llegada": "15:35",
 
     "vuelta_pais_origen": "GEO",
-    "vuelta_fecha_salida": "2027-01-12",
-    "vuelta_hora_salida": "20:25",
+    "vuelta_fecha_salida": "2027-01-07",
+    "vuelta_hora_salida": "06:00",
 
-    "vuelta_pais_destino": "CUB",
-    "vuelta_fecha_llegada": "2027-01-12",
-    "vuelta_hora_llegada": "23:40",   
+    "vuelta_pais_destino": "SCU",
+    "vuelta_fecha_llegada": "2027-01-07",
+    "vuelta_hora_llegada": "12:00",   
     
     "SinEscala": false,
 
