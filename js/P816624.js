@@ -54,10 +54,10 @@ window.datos = {
     "der_pais_origen": "GEORGETOWN (GEO)",
     "der_pais_destino": "SANTO DOMINGO LAS AMERICAS (SDQ)",
     //Fechas y horas de salida y llegada de la vuelta
-    "der_fecha_salida_origen": "2027-01-12",
-    "der_hora_salida_origen": "20:25",
-    "der_fecha_llegada_destino": "2027-01-12",
-    "der_hora_llegada_destino": "23:40",
+    "der_fecha_salida_origen": "2027-01-07",
+    "der_hora_salida_origen": "06:00",
+    "der_fecha_llegada_destino": "2027-01-07",
+    "der_hora_llegada_destino": "09:15",
     "der_tiempo": "03:15", //Tiempo
 
     "der_vuelo_escala": "Vuelo: 820", //Número de vuelo de la ida con escala
@@ -65,9 +65,9 @@ window.datos = {
     "der_pais_origen_escala": "SANTO DOMINGO LAS AMERICAS (SDQ)",
     "der_pais_destino_escala": "SANTIAGO DE CUBA (SCU)",
     //Fechas y horas de salida y llegada de la vuelta con escala
-    "der_fecha_salida_escala": "2026-06-30",
-    "der_hora_salida_escala": "20:35",
-    "der_fecha_llegada_escala": "2026-06-30",
-    "der_hora_llegada_escala": "23:10",
-    "der_tiempo_escala": "02:35", //Tiempo
+    "der_fecha_salida_escala": "2027-01-07",
+    "der_hora_salida_escala": "10:45",
+    "der_fecha_llegada_escala": "2027-01-07",
+    "der_hora_llegada_escala": "12:00",
+    "der_tiempo_escala": "01:15", //Tiempo
 }
