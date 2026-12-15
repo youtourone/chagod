@@ -1,15 +1,15 @@
 window.datos = {
-    "factura": "267186",
+    "factura": "325278",
 
-    "person": "MS. YUSLEISYS DE LAS MERCEDES PEREZ CRUZ",
-    "passport": "P104168",
-    "category": "Adult (33 years)",
-    "email": "yusleisysm@gmail.com",
+    "person": "MR. DANAY MICLIN GONZÁLEZ",
+    "passport": "P816624",
+    "category": "Adult (42 years)",
+    "email": "miclindanay@gmail.com",
     "nationality": "CUBA",
     "gender": "fem",
-    "phone": "+5355705004",
+    "phone": "+5358460930",
 
-    "ida_pais_origen": "HAB",
+    "ida_pais_origen": "SCU",
     "ida_fecha_salida": "2026-12-28",
     "ida_hora_salida": "16:30",
 
@@ -21,29 +21,29 @@ window.datos = {
     "vuelta_fecha_salida": "2027-01-12",
     "vuelta_hora_salida": "20:25",
 
-    "vuelta_pais_destino": "HAB",
+    "vuelta_pais_destino": "SCU",
     "vuelta_fecha_llegada": "2027-01-12",
     "vuelta_hora_llegada": "23:40",   
     
-    "SinEscala": true,
+    "SinEscala": false,
 
     "izq_vuelo": "vuelo: 821", //Número de vuelo de la ida
     //Pais de origen y destino de la ida
-    "izq_pais_origen": "HAB",
+    "izq_pais_origen": "SCU",
     "izq_pais_destino": "GEO",
     //Fechas y horas de salida y llegada de la ida
-    "izq_fecha_salida_origen": "2026-12-28",
+    "izq_fecha_salida_origen": "2026-12-24",
     "izq_hora_salida_origen": "16:30",
     "izq_fecha_llegada_destino": "2026-12-28",
-    "izq_hora_llegada_destino": "21:35",
-    "izq_tiempo": "04:15", //Tiempo
+    "izq_hora_llegada_destino": "17:45",
+    "izq_tiempo": "01:15", //Tiempo
     
     "izq_vuelo_escala": "Vuelo: 764", //Número de vuelo de la ida con escala
     //Pais de origen y destino de la ida con escala
-    "izq_pais_origen_escala": "HAB",
+    "izq_pais_origen_escala": "SCU",
     "izq_pais_destino_escala": "GEO",
     //Fechas y horas de salida y llegada de la ida con escala
-    "izq_fecha_salida_escala": "2027-01-12",
+    "izq_fecha_salida_escala": "2027-01-07",
     "izq_hora_salida_escala": "19:00",
     "izq_fecha_llegada_escala": "2026-06-17",
     "izq_hora_llegada_escala": "21:35",
