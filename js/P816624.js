@@ -6,7 +6,7 @@ window.datos = {
     "category": "Adult (42 years)",
     "email": "miclindanay@gmail.com",
     "nationality": "CUBA",
-    "gender": "fem",
+    "gender": "mas",
     "phone": "+5358460930",
 
     "ida_pais_origen": "SCU",
@@ -30,7 +30,7 @@ window.datos = {
     "izq_vuelo": "vuelo: 821", //Número de vuelo de la ida
     //Pais de origen y destino de la ida
     "izq_pais_origen": "SCU",
-    "izq_pais_destino": "GEO",
+    "izq_pais_destino": "SANTO DOMINGO LAS AMERICAS",
     //Fechas y horas de salida y llegada de la ida
     "izq_fecha_salida_origen": "2026-12-24",
     "izq_hora_salida_origen": "16:30",
