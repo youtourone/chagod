@@ -29,8 +29,8 @@ window.datos = {
 
     "izq_vuelo": "vuelo: 821", //Número de vuelo de la ida
     //Pais de origen y destino de la ida
-    "izq_pais_origen": "SCU",
-    "izq_pais_destino": "SANTO DOMINGO LAS AMERICAS",
+    "izq_pais_origen": "SANTIAGO DE CUBA (SCU)",
+    "izq_pais_destino": "SANTO DOMINGO LAS AMERICAS (SDQ)",
     //Fechas y horas de salida y llegada de la ida
     "izq_fecha_salida_origen": "2026-12-24",
     "izq_hora_salida_origen": "16:30",
@@ -40,8 +40,8 @@ window.datos = {
     
     "izq_vuelo_escala": "Vuelo: 764", //Número de vuelo de la ida con escala
     //Pais de origen y destino de la ida con escala
-    "izq_pais_origen_escala": "SCU",
-    "izq_pais_destino_escala": "GEO",
+    "izq_pais_origen_escala": "SANTO DOMINGO LAS AMERICAS (SDQ)",
+    "izq_pais_destino_escala": "GEORGETOWN (GEO)",
     //Fechas y horas de salida y llegada de la ida con escala
     "izq_fecha_salida_escala": "2027-01-07",
     "izq_hora_salida_escala": "19:00",
@@ -51,8 +51,8 @@ window.datos = {
     
     "der_vuelo": "Vuelo: 649", //Número de vuelo de la vuelta
     //Pais de origen y destino de la vuelta
-    "der_pais_origen": "GEO",
-    "der_pais_destino": "HAB",
+    "der_pais_origen": "GEORGETOWN (GEO)",
+    "der_pais_destino": "SANTO DOMINGO LAS AMERICAS (SDQ)",
     //Fechas y horas de salida y llegada de la vuelta
     "der_fecha_salida_origen": "2027-01-12",
     "der_hora_salida_origen": "20:25",
@@ -62,8 +62,8 @@ window.datos = {
 
     "der_vuelo_escala": "Vuelo: 820", //Número de vuelo de la ida con escala
     //Pais de origen y destino de la vuelta con escala
-    "der_pais_origen_escala": "GEO",
-    "der_pais_destino_escala": "HAB",
+    "der_pais_origen_escala": "SANTO DOMINGO LAS AMERICAS (SDQ)",
+    "der_pais_destino_escala": "SANTIAGO DE CUBA (SCU)",
     //Fechas y horas de salida y llegada de la vuelta con escala
     "der_fecha_salida_escala": "2026-06-30",
     "der_hora_salida_escala": "20:35",
