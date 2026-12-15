@@ -43,9 +43,9 @@ window.datos = {
     "izq_pais_origen_escala": "SANTO DOMINGO LAS AMERICAS (SDQ)",
     "izq_pais_destino_escala": "GEORGETOWN (GEO)",
     //Fechas y horas de salida y llegada de la ida con escala
-    "izq_fecha_salida_escala": "2027-01-07",
+    "izq_fecha_salida_escala": "2026-12-24",
     "izq_hora_salida_escala": "13:00",
-    "izq_fecha_llegada_escala": "2027-01-07",
+    "izq_fecha_llegada_escala": "2026-12-24",
     "izq_hora_llegada_escala": "15:35",
     "izq_tiempo_escala": "02:35m", //Tiempo
     
