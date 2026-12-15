@@ -13,15 +13,15 @@ window.datos = {
     "ida_fecha_salida": "2026-12-28",
     "ida_hora_salida": "16:30",
 
-    "ida_pais_destino": "SDQ",
+    "ida_pais_destino": "GEO",
     "ida_fecha_llegada": "2026-12-28",
     "ida_hora_llegada": "21:35",
 
-    "vuelta_pais_origen": "SDQ",
+    "vuelta_pais_origen": "GEO",
     "vuelta_fecha_salida": "2027-01-12",
     "vuelta_hora_salida": "20:25",
 
-    "vuelta_pais_destino": "GEO",
+    "vuelta_pais_destino": "CUB",
     "vuelta_fecha_llegada": "2027-01-12",
     "vuelta_hora_llegada": "23:40",   
     
